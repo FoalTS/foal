@@ -29,7 +29,7 @@
     "redis": "~4.7.1",
     "superagent": "~9.0.2",
     "supertest": "~7.3.2",
-    "typeorm": "0.3.30",
+    "typeorm": "0.3.31",
     "yamljs": "~0.3.0"
   },
   "devDependencies": {

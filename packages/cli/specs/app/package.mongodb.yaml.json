@@ -24,7 +24,7 @@
     "@foal/core": "^5.2.1",
     "mongodb": "~5.9.2",
     "source-map-support": "~0.5.21",
-    "typeorm": "0.3.30",
+    "typeorm": "0.3.31",
     "yamljs": "~0.3.0"
   },
   "devDependencies": {

@@ -44,7 +44,7 @@
   ],
   "dependencies": {
     "@foal/core": "^5.3.0",
-    "swagger-ui-dist": "~5.32.8"
+    "swagger-ui-dist": "~5.36.0"
   },
   "devDependencies": {
     "@types/mocha": "10.0.10",

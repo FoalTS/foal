@@ -35,10 +35,10 @@
     "react": "~19.2.7",
     "react-dom": "~19.2.7",
     "redis": "~4.7.1",
-    "socket.io-client": "~4.8.1",
+    "socket.io-client": "~4.8.4",
     "superagent": "~10.3.0",
     "supertest": "~7.3.2",
-    "typeorm": "0.3.30",
+    "typeorm": "0.3.31",
     "yamljs": "~0.3.0"
   },
   "devDependencies": {
