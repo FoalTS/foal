@@ -4,7 +4,11 @@ module.exports = {
   url: 'https://foalts.org',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
   favicon: 'img/logo.png',
   organizationName: 'FoalTS', // Usually your GitHub org/user name.
   projectName: 'foal', // Usually your repo name.
@@ -172,10 +176,6 @@ module.exports = {
           showReadingTime: true,
           editUrl:
             'https://github.com/FoalTS/foal/edit/master/docs',
-        },
-        googleAnalytics: {
-          trackingID: 'UA-112613053-1',
-          anonymizeIP: true,
         },
         theme: {
           customCss: [
