@@ -1,0 +1,8 @@
+/*
+ * Preflight is not imported on purpose: Infima already provides the base styles.
+ *
+ * The files are imported without `layer(...)` on purpose: Infima is not in a cascade
+ * layer, so its element styles (p, h2, a, etc) would override layered utilities.
+ */
+@import "tailwindcss/theme.css" prefix(tw);
+@import "tailwindcss/utilities.css" prefix(tw) source("../");
