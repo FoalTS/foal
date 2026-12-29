@@ -4,7 +4,11 @@ module.exports = {
   url: 'https://foalts.org',
   baseUrl: '/',
   onBrokenLinks: 'throw',
-  onBrokenMarkdownLinks: 'warn',
+  markdown: {
+    hooks: {
+      onBrokenMarkdownLinks: 'warn',
+    },
+  },
   favicon: 'img/logo.png',
   organizationName: 'FoalTS', // Usually your GitHub org/user name.
   projectName: 'foal', // Usually your repo name.
@@ -128,9 +132,8 @@ module.exports = {
       return {
         name: "docusaurus-tailwindcss",
         configurePostCss(postcssOptions) {
-          // Appends TailwindCSS and AutoPrefixer.
-          postcssOptions.plugins.push(require("tailwindcss"));
-          postcssOptions.plugins.push(require("autoprefixer"));
+          // TailwindCSS must run before the default plugins (postcss-preset-env, which includes AutoPrefixer).
+          postcssOptions.plugins.unshift(require("@tailwindcss/postcss"));
           return postcssOptions;
         },
       };
@@ -173,13 +176,10 @@ module.exports = {
           editUrl:
             'https://github.com/FoalTS/foal/edit/master/docs',
         },
-        googleAnalytics: {
-          trackingID: 'UA-112613053-1',
-          anonymizeIP: true,
-        },
         theme: {
           customCss: [
             './node_modules/remixicon/fonts/remixicon.css',
+            './src/css/tailwind.css',
             './src/css/custom.scss',
           ]
         },
