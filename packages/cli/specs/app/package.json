@@ -28,19 +28,19 @@
     "@foal/typeorm": "^5.2.1",
     "source-map-support": "~0.5.21",
     "sqlite3": "~5.1.7",
-    "typeorm": "0.3.30"
+    "typeorm": "0.3.31"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
     "@foal/cli": "^5.2.1",
     "@types/mocha": "10.0.10",
     "@types/node": "24.13.2",
-    "concurrently": "~9.2.3",
+    "concurrently": "~10.1.0",
     "eslint": "^10.0.0",
     "eslint-config-prettier": "^10.0.0",
-    "mocha": "~11.7.6",
+    "mocha": "~12.0.3",
     "prettier": "^3.0.0",
-    "supertest": "~7.2.2",
+    "supertest": "~7.3.2",
     "supervisor": "~0.12.0",
     "typescript": "~5.9.3",
     "typescript-eslint": "^8.0.0"
