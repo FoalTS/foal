@@ -132,9 +132,8 @@ module.exports = {
       return {
         name: "docusaurus-tailwindcss",
         configurePostCss(postcssOptions) {
-          // Appends TailwindCSS and AutoPrefixer.
-          postcssOptions.plugins.push(require("tailwindcss"));
-          postcssOptions.plugins.push(require("autoprefixer"));
+          // TailwindCSS must run before the default plugins (postcss-preset-env, which includes AutoPrefixer).
+          postcssOptions.plugins.unshift(require("@tailwindcss/postcss"));
           return postcssOptions;
         },
       };
@@ -180,6 +179,7 @@ module.exports = {
         theme: {
           customCss: [
             './node_modules/remixicon/fonts/remixicon.css',
+            './src/css/tailwind.css',
             './src/css/custom.scss',
           ]
         },
