@@ -43,7 +43,8 @@ my-app/
     scripts/
   package.json
   tsconfig.*.json
-  .eslintrc.js
+  .prettierrc
+  eslint.config.mjs
 ```
 
 Le répertoire racine extérieur `my-app` n'est qu'un conteneur pour votre projet.
@@ -56,7 +57,7 @@ Le répertoire racine extérieur `my-app` n'est qu'un conteneur pour votre proje
   - Le répertoire interne `scripts/` contient les scripts destinés à être appelés en ligne de commande (ex : create-user).
 - Le fichier `package.json` liste les dépendances et les commandes du projet.
 - Les fichiers `tsconfig.*.json` listent la configuration du compilateur TypeScript pour chaque commande `npm`.
-- Enfin, la configuration de linting peut être trouvée dans le fichier `.eslintrc.js`.
+- Enfin, la configuration de linting peut être trouvée dans le fichier `eslint.config.mjs`. Le style de code est configuré dans `.prettierrc`.
 
 > **TypeScript**
 >
