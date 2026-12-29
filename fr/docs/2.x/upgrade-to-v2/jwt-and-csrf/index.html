@@ -2,13 +2,10 @@
 <html lang="fr" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-2.x docs-doc-page docs-doc-id-upgrade-to-v2/jwt-and-csrf" data-has-hydrated="false">
 <head>
 <meta charset="UTF-8">
-<meta name="generator" content="Docusaurus v3.9.2">
+<meta name="generator" content="Docusaurus v3.10.2">
 <title data-rh="true">JWT hooks and CSRF protection | FoalTS</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:image" content="https://foalts.org/fr/img/meta-image.png"><meta data-rh="true" name="twitter:image" content="https://foalts.org/fr/img/meta-image.png"><meta data-rh="true" property="og:url" content="https://foalts.org/fr/docs/2.x/upgrade-to-v2/jwt-and-csrf"><meta data-rh="true" property="og:locale" content="fr"><meta data-rh="true" property="og:locale:alternate" content="en"><meta data-rh="true" property="og:locale:alternate" content="es"><meta data-rh="true" property="og:locale:alternate" content="id"><meta data-rh="true" name="docusaurus_locale" content="fr"><meta data-rh="true" name="docsearch:language" content="fr"><meta data-rh="true" name="docusaurus_version" content="2.x"><meta data-rh="true" name="docusaurus_tag" content="docs-default-2.x"><meta data-rh="true" name="docsearch:version" content="2.x"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-2.x"><meta data-rh="true" name="robots" content="noindex, nofollow"><meta data-rh="true" property="og:title" content="JWT hooks and CSRF protection | FoalTS"><meta data-rh="true" name="description" content="Configuration"><meta data-rh="true" property="og:description" content="Configuration"><link data-rh="true" rel="icon" href="/fr/img/logo.png"><link data-rh="true" rel="canonical" href="https://foalts.org/fr/docs/2.x/upgrade-to-v2/jwt-and-csrf"><link data-rh="true" rel="alternate" href="https://foalts.org/docs/2.x/upgrade-to-v2/jwt-and-csrf" hreflang="en"><link data-rh="true" rel="alternate" href="https://foalts.org/fr/docs/2.x/upgrade-to-v2/jwt-and-csrf" hreflang="fr"><link data-rh="true" rel="alternate" href="https://foalts.org/es/docs/2.x/upgrade-to-v2/jwt-and-csrf" hreflang="es"><link data-rh="true" rel="alternate" href="https://foalts.org/id/docs/2.x/upgrade-to-v2/jwt-and-csrf" hreflang="id"><link data-rh="true" rel="alternate" href="https://foalts.org/docs/2.x/upgrade-to-v2/jwt-and-csrf" hreflang="x-default"><link data-rh="true" rel="preconnect" href="https://VRIT2ZBVSX-dsn.algolia.net" crossorigin="anonymous"><link rel="alternate" type="application/rss+xml" href="/fr/blog/rss.xml" title="FoalTS RSS Feed">
 <link rel="alternate" type="application/atom+xml" href="/fr/blog/atom.xml" title="FoalTS Atom Feed">
 
-<link rel="preconnect" href="https://www.google-analytics.com">
-<script>window.ga=window.ga||function(){(ga.q=ga.q||[]).push(arguments)},ga.l=+new Date,ga("create","UA-112613053-1","auto"),ga("set","anonymizeIp",!0),ga("send","pageview")</script>
-<script async src="https://www.google-analytics.com/analytics.js"></script>
 
 
 
@@ -16,11 +13,11 @@
 
 
 <script src="https://m.servedby-buysellads.com/monetization.custom.js"></script>
-<script src="https://plausible.io/js/script.js" defer="defer" data-domain="foalts.org"></script><link rel="stylesheet" href="/fr/assets/css/styles.f5655608.css">
-<script src="/fr/assets/js/runtime~main.b7b2a9ce.js" defer="defer"></script>
-<script src="/fr/assets/js/main.3885a6b6.js" defer="defer"></script>
+<script src="https://plausible.io/js/script.js" defer="defer" data-domain="foalts.org"></script><link rel="stylesheet" href="/fr/assets/css/styles.2dc0ee43.css">
+<script src="/fr/assets/js/runtime~main.c7e0264b.js" defer="defer"></script>
+<script src="/fr/assets/js/main.0bb9af8a.js" defer="defer"></script>
 </head>
-<body class="navigation-with-keyboard">
+<body>
 <svg style="display: none;"><defs>
 <symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
 </defs></svg>
@@ -30,7 +27,7 @@
 <p>See also <a class="" href="/fr/docs/2.x/upgrade-to-v2/config-system#environment-variables">this</a>.</p>
 <h2 class="anchor anchorTargetHideOnScrollNavbar_vjPI" id="csrf-protection">CSRF protection<a href="#csrf-protection" class="hash-link" aria-label="Lien direct vers CSRF protection" title="Lien direct vers CSRF protection" translate="no">​</a></h2>
 <p>The package <code>@foal/csrf</code> has been removed. In version 2, the CSRF protection is directly included in the JWT hooks and can be enabled with <code>settings.jwt.csrf.enabled</code> (the configuration key <code>settings.csrf.enabled</code> has been removed).</p>
-<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#bfc7d5;--prism-background-color:#292d3e"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#bfc7d5;background-color:#292d3e"><code class="codeBlockLines_e6Vv"><span class="token-line" style="color:#bfc7d5"><span class="token plain">npm uninstall @foal/csrf</span><br></span></code></pre></div></div>
+<div class="language-text codeBlockContainer_Ckt0 theme-code-block" style="--prism-color:#bfc7d5;--prism-background-color:#292d3e"><div class="codeBlockContent_QJqH"><pre tabindex="0" class="prism-code language-text codeBlock_bY9V thin-scrollbar" style="color:#bfc7d5;background-color:#292d3e"><code class="codeBlockLines_e6Vv"><div class="token-line" style="color:#bfc7d5"><span class="token plain">npm uninstall @foal/csrf</span><br></div></code></pre></div></div>
 <p>There is no need anymore to provide a CSRF secret.</p>
 <p>There is no need anymore to set manually the value of the <code>sameSite</code> cookie attribute in the config.</p>
 <p>There is no need anymore to specify an expire time for the CSRF cookie.</p>
