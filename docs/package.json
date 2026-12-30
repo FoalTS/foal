@@ -10,7 +10,8 @@
     "deploy": "docusaurus deploy",
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",
-    "write-translations": "docusaurus write-translations"
+    "write-translations": "docusaurus write-translations",
+    "generate-release-images": "node scripts/generate-release-images.mjs"
   },
   "dependencies": {
     "@docusaurus/core": "~3.10.2",

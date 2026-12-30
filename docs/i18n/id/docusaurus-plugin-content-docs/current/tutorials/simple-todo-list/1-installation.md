@@ -43,7 +43,8 @@ my-app/
     scripts/
   package.json
   tsconfig.*.json
-  .eslintrc.js
+  .prettierrc
+  eslint.config.mjs
 ```
 
 Folder `my-app` merupakan folder induk proyek kita.
@@ -56,7 +57,7 @@ Folder `my-app` merupakan folder induk proyek kita.
   - Subfolder `scripts/` berisi script untuk dijalankan di terminal/prompt sebagai command line (seperti: create-user) 
 - File `package.json` berisi daftar dependency yang terinstal dan perintah menjalankan proyek.
 - File `tsconfig.*.json` berisi konfigurasi kompilasi TypeScript.
-- File `.eslintrc.js` berisi konfigurasi linting atau merapikan kode.
+- File `eslint.config.mjs` berisi konfigurasi linting. Gaya kode dikonfigurasi di `.prettierrc`.
 
 > **TypeScript**
 >
